@@ -1,0 +1,24 @@
+{
+  "columns": [
+    {
+      "name": "Year",
+      "type": "integer",
+      "description": "Year for each observation (2001–2020)."
+    },
+    {
+      "name": "Primary Enrollment",
+      "type": "float",
+      "description": "Total primary school enrollment for China in that given year."
+    },
+    {
+      "name": "GDP per Capita",
+      "type": "float",
+      "description": "Gross Domestic Product per person for that given year."
+    },
+    {
+      "name": "Country",
+      "type": "string",
+      "description": "China - Name of Country in Data Set."
+    }
+  ]
+}
